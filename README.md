@@ -10,3 +10,10 @@ I am learning Git and GitHub.
 ## Language
 
 Python
+## What I learned
+
+- Git basics
+- GitHub basics
+- Git initialization
+- Git commits
+- Git push and pull
